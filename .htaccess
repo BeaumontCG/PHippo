@@ -1,0 +1,5 @@
+# Block public access to files that are not part of the website.
+# The FTP deploy action still needs the sync-state file, so it must stay on the server.
+<FilesMatch "^(README\.md|\.ftp-deploy-sync-state\.json)$">
+    Require all denied
+</FilesMatch>
